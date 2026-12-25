@@ -1,16 +1,27 @@
-# React + Vite
+# Enoch Azariah — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive portfolio built with React and Vite. It introduces Enoch Azariah
+as a Computer Engineer and Freelance Developer, and retains existing projects,
+certificates, and hackathon records alongside the new project showcases.
 
-Currently, two official plugins are available:
+## Development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```sh
+npm install
+npm run dev
+```
 
-## React Compiler
+## Production
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```sh
+npm run build
+npm run preview
+```
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Deployed website and application cards show captured screenshots and link to
+their live demos. The desktop-app card calls out its missing UI screenshot
+instead of using a mock. Certificate cards use local image previews rendered
+from the original PDFs; the PDF sources remain in `public/images/certifications/`.
+The Certifications gallery includes the Machine Learning Specialization and
+Advanced Learning Algorithms certificates with their Coursera verification
+links. CampusPulse AI presents separate web-app and direct Android APK actions.

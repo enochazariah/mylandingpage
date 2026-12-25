@@ -7,24 +7,23 @@
     BlinkMacSystemFont,
     "Segoe UI",
     sans-serif;
-
-  color: #111111;
-  background: #f7f7f5;
-
+  color: #f1f5ee;
+  background: #0b100e;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --background: #f7f7f5;
-  --surface: #ffffff;
-  --surface-muted: #eeeeeb;
-  --text-primary: #111111;
-  --text-secondary: #626262;
-  --border: #deded9;
-  --accent: #111111;
+  --background: #0b100e;
+  --surface: #121a16;
+  --surface-muted: #18211c;
+  --text-primary: #f1f5ee;
+  --text-secondary: #aab5ac;
+  --text-muted: #748078;
+  --border: rgb(220 238 224 / 12%);
+  --accent: #b9ed7a;
 
-  --container: 1180px;
+  --container: 1200px;
   --radius-lg: 24px;
   --radius-md: 16px;
   --radius-sm: 10px;
@@ -35,13 +34,15 @@
 }
 
 html {
+  min-width: 320px;
   scroll-behavior: smooth;
+  scroll-padding-top: 82px;
 }
 
 body {
-  margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  margin: 0;
   background: var(--background);
   color: var(--text-primary);
 }
@@ -72,20 +73,8 @@ img {
 }
 
 ::selection {
-  background: var(--text-primary);
-  color: var(--background);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0c0c0c;
-    --surface: #151515;
-    --surface-muted: #202020;
-    --text-primary: #f5f5f5;
-    --text-secondary: #a1a1a1;
-    --border: #292929;
-    --accent: #f5f5f5;
-  }
+  background: var(--accent);
+  color: #10170e;
 }
 
 @media (max-width: 768px) {
@@ -98,13 +87,5 @@ img {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
   }
 }
