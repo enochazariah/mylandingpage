@@ -1,7 +1,7 @@
-# Enoch Azariah — Developer Portfolio
+# Elite Code — Developer Portfolio
 
-A responsive portfolio built with React and Vite. It introduces Enoch Azariah
-as a Computer Engineer and Freelance Developer, and retains existing projects,
+A responsive portfolio built with React and Vite. It presents Elite Code as a
+Computer Engineer and Freelance Developer brand, and retains existing projects,
 certificates, and hackathon records alongside the new project showcases.
 
 ## Development
